@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Singhal Decor (Latibazar-2)</title>
+  <meta name="description" content="Contact Singhal Decor in Latibazar-2 for kitchen remodeling, bathroom renovation, and home improvement services. Book a consultation or request a quote.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Singhal Decor (Latibazar-2)">
+  <meta property="og:description" content="Contact Singhal Decor in Latibazar-2 for kitchen remodeling, bathroom renovation, and home improvement services. Book a consultation or request a quote.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="contact.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600607687424-cec56fdfe55e?w=800&h=400&fit=crop">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- TailwindCDN with shared config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#2D3748',
+          secondary: '#EDF2F7',
+          accent: '#FF6B35',
+          surface: '#FAFAFA',
+          ink: '#1A202C'
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif']
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Compact Inline SVG Icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <path d="M14 2L20 8L26 4"/>
+          <path d="M2 10h20M6 14h20M10 18h16M14 22h12"/>
+        </svg>
+        <span class="text-primary text-lg font-semibold tracking-tight">Singhal Decor (Latibazar-2)</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors relative after:absolute after:block after:w-full after:h-0.5 after:bg-accent after:bottom-0 after:left-0 after:-z-10 after:transition-after" data-nav>Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors relative after:absolute after:block after:w-full after:h-0.5 after:bg-accent after:bottom-0 after:left-0 after:-z-10 after:transition-after" data-nav>About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors relative after:absolute after:block after:w-full after:h-0.5 after:bg-accent after:bottom-0 after:left-0 after:-z-10 after:transition-after" data-nav>Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors relative after:absolute after:block after:w-full after:h-0.5 after:bg-accent after:bottom-0 after:left-0 after:-z-10 after:transition-after" data-nav>Reviews</a>
+        <a href="contact.html" class="text-primary font-medium" data-nav>Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:099797 91000" class="inline-flex items-center rounded-md bg-accent px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity" aria-label="Call Now">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 2"/></svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center rounded-md border border-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent hover:text-white transition-all" aria-label="Book Visit">
+          Book Visit
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden p-2" aria-label="Open Mobile Menu">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full sm:translate-x-0 transition-transform duration-300" aria-label="Mobile Navigation">
+    <div class="flex flex-col h-full p-6 pt-8">
+      <button id="mobileCloseBtn" class="absolute top-4 right-4 p-2 hover:bg-slate-100 rounded-md" aria-label="Close Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-primary text-lg font-medium" data-nav>Home</a>
+        <a href="about.html" class="text-slate-700 text-lg font-medium" data-nav>About</a>
+        <a href="services.html" class="text-slate-700 text-lg font-medium" data-nav>Services</a>
+        <a href="reviews.html" class="text-slate-700 text-lg font-medium" data-nav>Reviews</a>
+        <a href="contact.html" class="text-accent text-lg font-medium" data-nav>Contact</a>
+      </nav>
+      <div class="mt-auto pt-4 border-t border-slate-100">
+        <div class="text-sm text-slate-500">
+          Lati Bazar Zone-2, Gita Mandir Rd, Ahmedabad, Gujarat 380022<br>
+          Mon - Sat: By Appointment / Call for Hours<br>
+          <a href="tel:099797 91000" class="text-accent hover:underline">099797 91000</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= MAIN CONTENT ========================= -->
+  <main class="pt-20 pb-12">
+
+    <!-- ============ SECTION: Quick Action Cards ============ -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <!-- Click-to-Call Card -->
+        <article class="group border rounded-2xl bg-secondary p-4 hover:border-accent transition-colors">
+          <div class="flex items-center gap-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 2"/></svg>
+            <div>
+              <p class="text-slate-600 text-sm">Call Now</p>
+              <p class="text-primary font-medium">099797 91000</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- WhatsApp Card -->
+        <article class="group border rounded-2xl bg-secondary p-4 hover:border-accent transition-colors">
+          <div class="flex items-center gap-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.01 5.99a2 2 0 1 1 1.99 3H20a2 2 0 0 1 1.99 3H22l4.95-4.95a2 2 0 0 1 0 2.83l-1.42 1.42a2 2 0 0 1-2.83 0L2 22.01a2 2 0 0 1-3.99-1.99H5.99a2 2 0 0 1-2-1.99 2 2 0 0 1 0-2.83l1.42-1.42z"/></svg>
+            <div>
+              <p class="text-slate-600 text-sm">WhatsApp</p>
+              <p class="text-primary font-medium">919979791000</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Business Hours Card -->
+        <article class="group border rounded-2xl bg-secondary p-4 hover:border-accent transition-colors">
+          <div class="flex items-center gap-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><path d="M16 2L16 8M8 2L8 10M12 2a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4Z"/></svg>
+            <div>
+              <p class="text-slate-600 text-sm">Hours</p>
+              <p class="text-primary font-medium">Mon - Sat: By Appointment</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Address Card -->
+        <article class="group border rounded-2xl bg-secondary p-4 hover:border-accent transition-colors">
+          <div class="flex items-center gap-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18c1.66 0 3.32-.27 4.79-.81.6-.38.96-.91.96-1.53V6l-6-6a1 1 0 0 0-1.73 1.73L3 9l6 6a1 1 0 0 0 .73.43Z"/><line x1="12" y1="9" x2="12" y2="12"/><line x1="18" y1="12" x2="24" y2="12"/></svg>
+            <div>
+              <p class="text-slate-600 text-sm">Address</p>
+              <p class="text-primary font-medium">Lati Bazar Zone-2,<br>Gita Mandir Rd, Ahmedabad 380022</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SECTION: Google Maps ============ -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+      <div class="border rounded-2xl overflow-hidden bg-secondary">
+        <!-- Embedded Google Maps iframe -->
+        <iframe
+          width="100%"
+          height="420"
+          style="border:0"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Singhal%20Decor%20%28Latibazar-2%29%20Lati%20Bazar%20Zone-2%2C%20Gita%20Mandir%20Rd%2C%20Ahmedabad%2C%20Gujarat%20380022&output=embed">
+        </iframe>
+        <!-- Direct Open in Google Maps Link -->
+        <div class="p-4">
+          <a href="https://www.google.com/maps/place/Singhal+Decor+%28Latibazar-2%29/data!4m7!3m6!1s0x395e8508ad767891:0xa392b9187b8b6eea!8m2!3d23.0102946!4d72.5886531!16s%2Fg%2F11h0g_2fyn" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-md bg-accent px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+            Open in Google Maps
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 2"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION: Booking / Inquiry Form ============ -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 py-12">
+      <div class="bg-secondary rounded-2xl p-6 sm:p-8">
+        <h2 class="text-primary text-2xl font-bold mb-6">Book a Consultation</h2>
+        <form id="bookingForm" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label for="fullName" class="block text-sm font-medium mb-2">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:outline-none transition-colors" placeholder="John Doe">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium mb-2">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:outline-none transition-colors" placeholder="98765 43210">
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label for="service" class="block text-sm font-medium mb-2">Service Interest</label>
+            <select id="service" name="service" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:outline-none transition-colors">
+              <option value="" disabled selected>Select a service</option>
+              <option value="Kitchen Remodeling">Kitchen Remodeling</option>
+              <option value="Bathroom Renovation">Bathroom Renovation</option>
+              <option value="Flooring Installation">Flooring Installation</option>
+              <option value="Paint & Color Consulting">Paint & Color Consulting</option>
+              <option value="Custom Cabinetry">Custom Cabinetry</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label for="dateTime" class="block text-sm font-medium mb-2">Preferred Date & Time</label>
+            <input type="datetime-local" id="dateTime" name="dateTime" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:outline-none transition-colors">
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium mb-2">Message (Optional)</label>
+            <textarea id="message" name="message" rows="3" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:outline-none resize-none transition-colors" placeholder="Any specific requirements?"></textarea>
+          </div>
+
+          <button type="submit" class="w-full rounded-xl bg-accent py-3 px-4 text-sm font-medium text-white hover:opacity-90 transition-opacity mt-4">
+            Submit Request
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-10">
+        <div class="col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="6" y="6" width="20" height="20" rx="4"/>
+              <path d="M14 2L20 8L26 4"/>
+              <path d="M2 10h20M6 14h20M10 18h16M14 22h12"/>
+            </svg>
+            <span class="text-opacity-80">Singhal Decor (Latibazar-2)</span>
+          </div>
+          <p class="text-opacity-70 text-sm">Your trusted partner for home improvement in Latibazar-2. We bring expertise and style to every project.</p>
+        </div>
+
+        <div>
+          <h5 class="text-opacity-80 font-medium mb-3">Quick Links</h5>
+          <nav>
+            <a href="index.html" class="block text-opacity-60 hover:text-white transition-colors text-sm">Home</a>
+            <a href="about.html" class="block text-opacity-60 hover:text-white transition-colors text-sm">About</a>
+            <a href="services.html" class="block text-opacity-60 hover:text-white transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="block text-opacity-60 hover:text-white transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="block text-opacity-60 hover:text-white transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+
+        <div>
+          <h5 class="text-opacity-80 font-medium mb-3">Contact</h5>
+          <nav class="text-opacity-60 text-sm">
+            <p>Lati Bazar Zone-2, Gita Mandir Rd, Ahmedabad, Gujarat 380022</p>
+            <p><a href="tel:099797 91000" class="hover:text-white transition-colors">099797 91000</a></p>
+            <p class="mt-2">Mon - Sat: By Appointment / Call for Hours</p>
+          </nav>
+        </div>
+
+        <div>
+          <h5 class="text-opacity-80 font-medium mb-3">Services</h5>
+          <nav class="text-opacity-60 text-sm">
+            <p>Kitchen Remodeling</p>
+            <p>Bathroom Renovation</p>
+            <p>Flooring Installation</p>
+            <p>Paint & Color Consulting</p>
+            <p>Custom Cabinetry</p>
+          </nav>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-slate-900/20">
+        <p class="text-center text-opacity-50 text-sm">© 2024 Singhal Decor. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= BOTTOM SCRIPTS ========================= -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.remove('translate-x-full');
+        mobileDrawer.classList.add('translate-x-0');
+      });
+    }
+
+    if (mobileCloseBtn) {
+      mobileCloseBtn.addEventListener('click', () => {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileDrawer.classList.remove('translate-x-0');
+      });
+    }
+  </script>
+
+  <script>
+    // Form Submission Handling
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const dateTime = document.getElementById('dateTime').value;
+      const message = document.getElementById('message').value.trim();
+
+      // Build confirmation message
+      let confirmation = `<div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-6"><div class="bg-white rounded-2xl p-8 max-w-sm w-full text-left shadow-lg" style="animation: popIn 0.3s cubic-bezier(0.16,1,0.3,1);">
+        <div class="flex items-center gap-3 mb-6">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span class="text-primary font-bold text-xl">Booking Submitted</span>
+        </div>
+        <p class="text-slate-600 text-base mb-4">Thank you <strong>${fullName}</strong>, your consultation request has been received.</p>`;
+
+      if (phone) {
+        confirmation += `<p class="text-slate-600 text-base mb-4">We'll contact you at <strong>${phone}</strong> to confirm your preferred time: <strong>${dateTime || 'N/A'}</strong> for <strong>${service || 'selected service'}</strong>.</p>`;
+        confirmation += `<p class="text-slate-600 text-base">A WhatsApp message will also be sent to <a href="https://wa.me/919979791000?text=Consultation%20request%20from%20${encodeURIComponent(fullName)}%20%7C%20${phone}" target="_blank" class="text-accent hover:underline">919979791000</a>.</p>`;
+      } else {
+        confirmation += `<p class="text-slate-600 text-base mb-4">We'll contact you shortly regarding <strong>${service || 'your request'}</strong> at the preferred time.</p>`;
+      }
+
+      if (message) {
+        confirmation += `<p class="text-slate-600 text-base mt-4"><strong>Message:</strong> ${message}</p>`;
+      }
+
+      confirmation += `</div></div>`;
+
+      // Show inline confirmation
+      const confirmationBox = document.createElement('div');
+      confirmationBox.innerHTML = confirmation;
+      document.body.appendChild(confirmationBox);
+
+      // Auto-remove after 5 seconds
+      setTimeout(() => {
+        confirmationBox.style.transition = 'opacity 0.3s ease';
+        confirmationBox.style.opacity = '0';
+        setTimeout(() => confirmationBox.remove(), 300);
+      }, 5000);
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver Scroll Reveal
+    document.addEventListener('DOMContentLoaded', function() {
+      const revealElements = document.querySelectorAll('.reveal');
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+            entry.target.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      // Set initial visibility for elements already in viewport
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    });
+  </script>
+
+  <script>
+    // Floating WhatsApp Button
+    const whatsappDigits = '919979791000';
+    const waUrl = `https://wa.me/${whatsappDigits}`;
+
+    const waBtn = document.createElement('a');
+    waBtn.href = waUrl;
+    waBtn.target = '_blank';
+    waBtn.rel = 'noopener noreferrer';
+    waBtn.innerHTML = `
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.01 5.99a2 2 0 1 1 1.99 3H20a2 2 0 0 1 1.99 3H22l4.95-4.95a2 2 0 0 1 0 2.83l-1.42 1.42a2 2 0 0 1-2.83 0L2 22.01a2 2 0 0 1-3.99-1.99H5.99a2 2 0 0 1-2-1.99 2 2 0 0 1 0-2.83l1.42-1.42z"/></svg>
+    `;
+    waBtn.className = 'fixed bottom-6 right-6 rounded-full bg-green-500 p-3 shadow-2xl hover:shadow-3xl transition-shadow z-50';
+    waBtn.ariaLabel = 'WhatsApp';
+    document.body.appendChild(waBtn);
+  </script>
+
+</body>
+</html>

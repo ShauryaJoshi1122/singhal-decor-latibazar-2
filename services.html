@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Singhal Decor (Latibazar-2)</title>
+  <meta name="description" content="Singhal Decor - Specialized home improvement services including Kitchen Remodeling, Bathroom Renovation, Flooring Installation, Paint & Color Consulting, and Custom Cabinetry in Latibazar-2, Ahmedabad. Transform your home with expert style.">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Services | Singhal Decor (Latibazar-2)">
+  <meta property="og:description" content="Specialized home improvement services for your home transformation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://singhaldecor.example.com/services.html">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2D3748',
+            secondary: '#EDF2F7',
+            accent: '#FF6B35',
+            surface: '#FAFAFA',
+            ink: '#1A202C'
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================================================= -->
+  <!-- STICKY HEADER (IDENTICAL ACROSS ALL 5 PAGES)                 -->
+  <!-- ============================================================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Name -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="1.5"/>
+          <polyline points="21 15 16 21 10 21"/>
+        </svg>
+        <span class="text-primary text-xl font-bold tracking-tight">Singhal Decor (Latibazar-2)</span>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-ink hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="text-primary font-medium border-b-2 border-primary">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-accent transition-colors">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:099797 91000" class="bg-accent text-white px-4 py-2 rounded-full text-sm font-medium hover:opacity-90 transition-opportunity">
+          Call Now
+        </a>
+        <a href="contact.html" class="bg-secondary text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-white transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================= -->
+  <!-- MOBILE HAMBURGER & DRAWER (VANILLA JS)                       -->
+  <!-- ============================================================= -->
+  <div class="fixed inset-0 z-40 hidden" id="mobileDrawer">
+    <div class="fixed right-0 top-0 h-full w-64 bg-white shadow-lg transform translate-x-full transition-transform duration-300" id="mobileSlide">
+      <div class="p-6 pt-8">
+        <a href="javascript:void(0)" class="absolute top-4 right-4 text-ink text-xl" id="mobileClose">&times;</a>
+        <nav class="space-y-6">
+          <a href="index.html" class="block text-lg font-medium text-primary hover:text-accent transition-colors">Home</a>
+          <a href="about.html" class="block text-lg font-medium text-slate-600 hover:text-accent transition-colors">About</a>
+          <a href="services.html" class="block text-lg font-medium text-primary">Services</a>
+          <a href="reviews.html" class="block text-lg font-medium text-slate-600 hover:text-accent transition-colors">Reviews</a>
+          <a href="contact.html" class="block text-lg font-medium text-slate-600 hover:text-accent transition-colors">Contact</a>
+        </nav>
+        <div class="mt-8 pt-8 border-t border-slate-200 flex flex-col gap-3">
+          <a href="tel:099797 91000" class="text-accent font-medium">Call Now</a>
+          <a href="contact.html" class="text-primary">Book Visit</a>
+        </div>
+      </div>
+    </div>
+    <button class="fixed top-6 left-6 z-50 text-2xl font-bold text-primary" id="mobileMenuBtn" aria-label="Open mobile menu">&#9776;</button>
+  </div>
+
+  <!-- ============================================================= -->
+  <!-- PAGE HERO                                                     -->
+  <!-- ============================================================= -->
+  <section class="pt-24 pb-16 md:pt-32 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <p class="text-accent text-sm font-medium uppercase tracking-widest mb-4">Our Services</p>
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-primary leading-none mb-6">
+          Transform Your Home<br>with Expert Style
+        </h1>
+        <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto mb-8">
+          Specialized home improvement services designed to increase your home's value and beauty.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="contact.html" class="bg-primary text-white px-6 py-3 rounded-full text-sm font-medium hover:opacity-90 transition-opacity">
+            Get Started Today
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= -->
+  <!-- DETAILED SERVICE CARDS                                       -->
+  <!-- ============================================================= -->
+  <section class="py-20 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Kitchen Remodeling -->
+        <div class="group rounded-2xl bg-secondary p-6 hover:bg-primary/5 transition-colors border border-slate-100/50">
+          <p class="text-actext text-sm font-medium uppercase tracking-widest mb-3">Kitchen Remodeling</p>
+          <h3 class="text-2xl font-bold text-primary group-hover:text-accent transition-colors mb-3">Full kitchen renovation with modern layouts</h3>
+          <p class="text-slate-600 text-base leading-relaxed">Comprehensive kitchen transformation including layout optimization, cabinet installation, countertop selection, and appliance integration.</p>
+          <div class="mt-4">
+            <span class="text-slate-500 text-sm">Benefit: </span>
+            <span class="text-primary font-medium">Increase home value and functionality</span>
+          </div>
+          <a href="contact.html" class="mt-4 inline-block text-accent text-sm font-medium hover:underline">Book This Service →</a>
+        </div>
+
+        <!-- Bathroom Renovation -->
+        <div class="group rounded-2xl bg-secondary p-6 hover:bg-primary/5 transition-colors border border-slate-100/50">
+          <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Bathroom Renovation</p>
+          <h3 class="text-2xl font-bold text-primary group-hover:text-accent transition-colors mb-3">Spa-inspired bathroom makeovers</h3>
+          <p class="text-slate-600 text-base leading-relaxed">Create a personal retreat with spa-inspired designs, modern fixtures, quality tiling, and thoughtful lighting that transforms your bathroom into a relaxing oasis.</p>
+          <div class="mt-4">
+            <span class="text-slate-500 text-sm">Benefit: </span>
+            <span class="text-primary font-medium">Create a relaxing personal retreat</span>
+          </div>
+          <a href="contact.html" class="mt-4 inline-block text-accent text-sm font-medium hover:underline">Book This Service →</a>
+        </div>
+
+        <!-- Flooring Installation -->
+        <div class="group rounded-2xl bg-secondary p-6 hover:bg-primary/5 transition-colors border border-slate-100/50">
+          <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Flooring Installation</p>
+          <h3 class="text-2xl font-bold text-primary group-hover:text-accent transition-colors mb-3">Expert installation of wood and tile</h3>
+          <p class="text-slate-600 text-base leading-relaxed">Professional installation of wood, tile, and other flooring materials with precision cutting, proper subfloor preparation, and finishing for durable, beautiful floor surfaces.</p>
+          <div class="mt-4">
+            <span class="text-slate-500 text-sm">Benefit: </span>
+            <span class="text-primary font-medium">Durable and beautiful floor surfaces</span>
+          </div>
+          <a href="contact.html" class="mt-4 inline-block text-accent text-sm font-medium hover:underline">Book This Service →</a>
+        </div>
+
+        <!-- Paint & Color Consulting -->
+        <div class="group rounded-2xl bg-secondary p-6 hover:bg-primary/5 transition-colors border border-slate-100/50">
+          <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Paint & Color Consulting</p>
+          <h3 class="text-2xl font-bold text-primary group-hover:text-accent transition-colors mb-3">Professional color selection and application</h3>
+          <p class="text-slate-600 text-base leading-relaxed">Expert color consultation and application service helping you choose the perfect palette for each room to create the desired ambiance and mood.</p>
+          <div class="mt-4">
+            <span class="text-slate-500 text-sm">Benefit: </span>
+            <span class="text-primary font-medium">Perfect ambiance for every room</span>
+          </div>
+          <a href="contact.html" class="mt-4 inline-block text-accent text-sm font-medium hover:underline">Book This Service →</a>
+        </div>
+
+        <!-- Custom Cabinetry -->
+        <div class="group rounded-2xl bg-secondary p-6 hover:bg-primary/5 transition-colors border border-slate-100/50">
+          <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Custom Cabinetry</p>
+          <h3 class="text-2xl font-bold text-primary group-hover:text-accent transition-colors mb-3">Bespoke storage solutions crafted to fit</h3>
+          <p class="text-slate-600 text-base leading-relaxed">Bespoke storage solutions crafted to your exact specifications, maximizing space and organization while adding custom aesthetic value to any room in your home.</p>
+          <div class="mt-4">
+            <span class="text-slate-500 text-sm">Benefit: </span>
+            <span class="text-primary font-medium">Maximize space and organization</span>
+          </div>
+          <a href="contact.html" class="mt-4 inline-block text-accent text-sm font-medium hover:underline">Book This Service →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= -->
+  <!-- 3-STEP HOW IT WORKS PROCESS                                 -->
+  <!-- ============================================================= -->
+  <section class="py-24 md:py-32 bg-secondary">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-3 text-center">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-primary mx-auto mb-4 flex items-center justify-center">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 15 15 22"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">1. Reach Out / Book</h3>
+          <p class="text-slate-600">Contact us via phone, WhatsApp, or the form to schedule your service.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-primary mx-auto mb-4 flex items-center justify-center">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">2. Consultation / Visit</h3>
+          <p class="text-slate-600">Our expert visits your home, understands your vision, and provides a detailed plan.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-primary mx-auto mb-4 flex items-center justify-center">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">3. Quality Delivery &amp; Follow-up</h3>
+          <p class="text-slate-600">We deliver exceptional results and follow up to ensure complete satisfaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= -->
+  <!-- INTERACTIVE FAQ ACCORDION                                    -->
+  <!-- ============================================================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-8 text-center">
+        <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Frequently Asked Questions</p>
+        <h2 class="text-3xl font-extrabold text-primary">Have a Question?</h2>
+      </div>
+      
+      <div class="space-y-2">
+        <!-- Q1 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-secondary text-left hover:bg-primary/5 transition-colors border border-slate-100/50">
+            <span class="text-primary font-medium text-lg">Do you provide design consultation for kitchen remodels?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 pl-6 text-slate-600 text-base">
+            Yes, we provide comprehensive design consultation for kitchen remodels. Our experts will help you optimize your layout, select materials, and create a functional space that matches your style and budget.
+          </div>
+        </div>
+        
+        <!-- Q2 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-secondary text-left hover:bg-primary/5 transition-colors border border-slate-100/50">
+            <span class="text-primary font-medium text-lg">What is the typical timeline for a bathroom renovation?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 pl-6 text-slate-600 text-base">
+            Bathroom renovation timelines typically range from 2-4 weeks depending on the scope of work, including demolition, plumbing, electrical, tiling, fixture installation, and finishing.
+          </div>
+        </div>
+        
+        <!-- Q3 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-secondary text-left hover:bg-primary/5 transition-colors border border-slate-100/50">
+            <span class="text-primary font-medium text-lg">Do you offer color consulting for paint selection?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 pl-6 text-slate-600 text-base">
+            Absolutely! Our paint & color consulting service helps you select the perfect palette for each room, considering lighting, existing decor, and the ambiance you want to create.
+          </div>
+        </div>
+        
+        <!-- Q4 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-secondary text-left hover:bg-primary/5 transition-colors border border-slate-100/50">
+            <span class="text-primary font-medium text-lg">Are your flooring installations suitable for high-traffic areas?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 pl-6 text-slate-600 text-base">
+            Yes, we install durable flooring materials suitable for high-traffic areas. We recommend appropriate materials and finishes based on your specific usage and lifestyle needs.
+          </div>
+        </div>
+        
+        <!-- Q5 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-secondary text-left hover:bg-primary/5 transition-colors border border-slate-100/50">
+            <span class="text-primary font-medium text-lg">Do you provide warranties on custom cabinetry?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 pl-6 text-slate-600 text-base">
+            Yes, we provide warranties on our custom cabinetry workmanship and materials. Specific warranty terms are discussed during the consultation phase.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= -->
+  <!-- MICRO-INTERACTIONS & FOOTER                                 -->
+  <!-- ============================================================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileClose = document.getElementById('mobileClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileDrawer.classList.remove('translate-x-full');
+      mobileDrawer.classList.add('translate-x-0');
+    });
+
+    mobileClose.addEventListener('click', () => {
+      mobileDrawer.classList.add('translate-x-full');
+      mobileDrawer.classList.remove('translate-x-0');
+    });
+
+    // Close mobile menu on link click
+    const mobileLinks = mobileDrawer.querySelectorAll('nav a, .mt-8 a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileDrawer.classList.remove('translate-x-0');
+      });
+    });
+
+    // IntersectionObserver scroll reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      revealElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+
+  <script>
+    // Floating WhatsApp button
+    const whatsappUrl = 'https://wa.me/919979791000';
+    const waButton = document.createElement('a');
+    waButton.href = whatsappUrl;
+    waButton.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.68 11.53c-.21-.32-.45-.63-.69-.95-.24-.32-.47-.63-.69-.95-.05-.09-.07-.19-.07.28 0 .21.08.32.18.31.23.67.33 1.06.33.39 0 .78-.12 1.15-.35.37-.23.69-.55.96-.95.09-.09.17-.19.25-.28.08-.09.16-.2 .25-.3 .09-.1 .18-.2 .28-.3 .1-.1.19-.2.28-.3 .09-.1.18-.2.28-.3s.19-.2.28-.3c.09-.1.18-.2.28-.3.1-.1.18-.2.28-.3.09-.1.17-.2.25-.3.08-.1.16-.2.25-.3.09-.1.17-.19.25-.3.08-.09.16-.18.25-.3.09-.12.17-.2.25-.3.09-.1.18-.19.28-.3.1-.1.31-.2.51-.3.2-.1.41-.18.61-.3.2-.13.39-.28.57-.43.18-.14.35-.28.51-.42.15-.13.28-.27.4-.41.12-.13.23-.27.34-.4.11-.13.2-.26.28-.4.08-.13.15-.27.23-.4.08-.13.15-.27.23-.4.07-.12.14-.24.22-.36.08-.12.15-.24.23-.35.09-.11.17-.22.25-.33.09-.12.17-.23.25-.35.08-.11.15-.22.23-.33.09-.11.17-.22.26-.34.1-.12.19-.23.28-.35.09-.12.17-.23.25-.35.08-.11.15-.21.23-.32.08-.1.16-.2.25-.3.09-.1.17-.19.28-.3.1-.1.31-.2.51-.3.2-.1.41-.18.61-.3.2-.11.39-.27.57-.43.18-.14.35-.28.51-.42.15-.13.28-.27.4-.41.12-.13.23-.27.34-.4.11-.13.2-.26.28-.4.08-.13.15-.27.23-.4z"/><path d="M0 0h24v24H0V0z" fill="none"/></svg>';
+    waButton.className = 'fixed bottom-6 right-6 z-50 bg-green-600 text-white rounded-full p-3 hover:bg-green-700 transition-colors shadow-lg';
+    waButton.ariaLabel = 'WhatsApp us';
+    document.body.appendChild(waButton);
+  </script>
+
+  <!-- ============================================================= -->
+  <!-- IDENTICAL FOOTER (ALL 5 PAGES)                              -->
+  <!-- ============================================================= -->
+  <footer class="bg-primary text-white py-16 md:py-24 border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-5">
+        <div class="col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 21 10 21"/>
+            </svg>
+            <span class="text-lg font-bold">Singhal Decor</span>
+          </div>
+          <p class="text-slate-300 text-sm">Your trusted home improvement partner in Latibazar-2, Ahmedabad.</p>
+        </div>
+        
+        <div>
+          <h4 class="font-medium text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-medium text-sm uppercase tracking-wider mb-4">Contact</h4>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.33 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.33-8.67A2 2 0 0 1 4.12 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 8.95 8.95 0 0 1-6.13 3.45 2 2 0 0 1-2.07-.91A2 2 0 0 1 2 6.88a2 2 0 0 1 2-2 12.75 12.75 0 0 0 2.07-2c4.97 0 9.24 1.83 12.44 5.31.11.09.23.17.35.26.06.04.12.08.18.12.07.05.14.08.23.08.1.0 1.99-.01 2.83-.36.56-.18.8-.51.8-1.01v-5.06a2 2 0 0 0-1.63-3.37 19.95 19.95 0 0 0-12.42-3.96 2 2 0 0 0-3.95 0 19.92 19.92 0 0 0-3.95 0 2 2 0 0 0-1.63 3.37 8.96 8.96 0 0 0-6.12 3.45 2 2 0 0 1-2.07.92 12.81 12.81 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 9 9 0 0 1-6.13 3.45 2 2 0 0 1-2-.93 2 2 0 0 1 2-2 12.81 12.81 0 0 0 .7-2.81 2 2 0 0 1 .45-2.33 8.96 8.96 0 0 1 6.13-3.45 2 2 0 0 1 2.07.92 12.82 12.82 0 0 0 .7 2.81 2 2 0 0 1 .45 2.33 9 9 0 0 1 6.13 3.45 2 2 0 0 1 2 .93 2 2 0 0 1-.45 2.33 12.83 12.83 0 0 0 .7-2.81 2 2 0 0 1-.45-2.33 12.82 12.82 0 0 1 6.13-3.45 2 2 0 0 1 2-.93 2 2 0 0 1 2.07.92 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1 .45 2.33z"/></svg>
+              <span>Lati Bazar Zone-2, Gita Mandir Rd, Ahmedabad, Gujarat 380022</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.33 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.33-8.67A2 2 0 0 1 4.12 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 8.95 8.95 0 0 1-6.13 3.45 2 2 0 0 1-2.07-.91A2 2 0 0 1 2 6.88a2 2 0 0 1 2-2 12.75 12.75 0 0 0 2.07-2c4.97 0 9.24 1.83 12.44 5.31.11.09.23.17.35.26.06.04.12.08.18.12.07.05.14.08.23.08.1.0 1.99-.01 2.83-.36.56-.18.8-.51.8-1.01v-5.06a2 2 0 0 0-1.63-3.37 19.95 19.95 0 0 0-12.42-3.96 2 2 0 0 0-3.95 0 19.92 19.92 0 0 0-3.95 0 2 2 0 0 0-1.63 3.37 8.96 8.96 0 0 0-6.12 3.45 2 2 0 0 1-2.07.92 12.81 12.81 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 8.95 8.95 0 0 1-6.13 3.45 2 2 0 0 1-2.07-.91 2 2 0 0 1 2-2 12.75 12.75 0 0 0 2.07-2c4.97 0 9.24 1.83 12.44 5.31.11.09.23.17.35.26.06.04.12.08.18.12.07.05.14.08.23.08.1.0 1.99-.01 2.83-.36.56-.18.8-.51.8-1.01v-5.06a2 2 0 0 0-1.63-3.37 19.95 19.95 0 0 0-12.42-3.96 2 2 0 0 0-3.95 0 19.92 19.92 0 0 0-3.95 0 2 2 0 0 0-1.63 3.37 8.96 8.96 0 0 0-6.12 3.45 2 2 0 0 1-2.07.92 12.81 12.81 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 8.95 8.95 0 0 1-6.13 3.45 2 2 0 0 1-2.07-.91 2 2 0 0 1 2-2 12.75 12.75 0 0 0 2.07-.91 12.81 12.81 0 0 0 .7-2.81 2 2 0 0 1 .45-2.33 8.96 8.96 0 0 1 6.13-3.45 2 2 0 0 1 2.07.92 12.82 12.82 0 0 0 .7 2.81 2 2 0 0 1 .45 2.33z"/></svg>
+              <span>099797 91000</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-4-6 8a2 2 0 0 1-2.73-1H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h7l-2.75 14.25L14 21l-6.5-2.5a2.5 2.5 0 0 1-2-2.5L3 7l9 11 6-8a2 2 0 0 1 2-2h7l-2.75-14.25L9 3l6.5 2.5a2.5 2.5 0 0 1 2 2.5l6 8 4-4 7 20z"/></svg>
+              <span>919979791000</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="mt-8 pt-8 border-t border-slate-200/10 text-center text-slate-300 text-sm">
+        <p>2024 Singhal Decor (Latibazar-2). All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

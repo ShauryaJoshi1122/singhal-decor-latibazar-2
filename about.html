@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Singhal Decor (Latibazar-2)</title>
+  <meta name="description" content="About Singhal Decor (Latibazar-2) — Home improvement store in Ahmedabad. Trustworthy & inviting transformation of your home with expert style since 2010.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Us | Singhal Decor (Latibazar-2)">
+  <meta property="og:description" content="Home improvement store in Ahmedabad. Trustworthy & inviting transformation of your home with expert style.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://singhaldecor.latibazar-2/about.html">
+  <meta property="og:image" content="https://singhaldecor.latibazar-2/logo.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#2D3748",
+            secondary: "#EDF2F7",
+            accent: "#FF6B35",
+            surface: "#FAFAFA",
+            ink: "#1A202C"
+          },
+          fontFamily: {
+            heading: ["Outfit", "sans-serif"],
+            sans: ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Mark -->
+        <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="9" cy="9" r="3"/>
+          <circle cx="15" cy="15" r="3"/>
+        </svg>
+        <span class="text-primary text-lg font-heading font-semibold">Singhal Decor (Latibazar-2)</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-ink hover:text-ac transition-colors">Home</a>
+        <a href="about.html" class="text-primary relative font-heading font-medium after:content-[''] after:absolute after:left-0 after:bottom--2 after:w-full after:h-0.5 after:bg-ac after:transition-after about:after">About</a>
+        <a href="services.html" class="text-ink hover:text-ac transition-colors">Services</a>
+        <a href="reviews.html" class="text-ink hover:text-ac transition-colors">Reviews</a>
+        <a href="contact.html" class="text-ink hover:text-ac transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:099797 91000" class="inline-flex items-center rounded-md bg-ac px-4 py-2 text-sm font-medium text-white hover:bg-orange-600 transition-colors">
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-ink hover:border-ac hover:text-ac transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE HAMBURGER + DRAWER ========================= -->
+  <div class="mobile-menu-btn hidden md:hidden flex items-center gap-2 p-2">
+    <svg class="h-6 w-6 text-ink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+    <span class="text-sm font-medium">Menu</span>
+  </div>
+
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full transition-transform duration-300">
+    <div class="h-full flex flex-col p-6">
+      <a href="index.html" class="block py-3 text-lg font-heading font-semibold text-ink hover:underline">Home</a>
+      <a href="about.html" class="block py-3 text-lg font-heading font-semibold text-primary hover:underline">About</a>
+      <a href="services.html" class="block py-3 text-lg font-heading font-semibold text-ink hover:underline">Services</a>
+      <a href="reviews.html" class="block py-3 text-lg font-heading font-semibold text-ink hover:underline">Reviews</a>
+      <a href="contact.html" class="block py-3 text-lg font-heading font-semibold text-ink hover:underline">Contact</a>
+      <div class="mt-8 pt-8 border-t border-slate-200">
+        <a href="tel:099797 91000" class="block py-3 text-ac font-medium">Call Now: 099797 91000</a>
+        <a href="https://wa.me/919979791000" class="block py-3 text-ac font-medium">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 pb-24 bg-secondary min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <p class="inline-block rounded-md bg-ac px-3 py-1 text-xs font-medium text-white mb-6">Transform your home with expert style</p>
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-heading font-black text-primary leading-tight mb-4">
+          About Singhal Decor
+        </h1>
+        <p class="text-2xl text-ink max-w-2xl mx-auto mb-8">
+          Trustworthy & inviting transformation of your home since 2010.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= BUSINESS STORY ========================= -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-heading font-semibold text-primary mb-6">Our Story</h2>
+          <p class="text-ink leading-relaxed mb-6">
+            Singhal Decor (Latibazar-2) has been Ahmedabad’s trusted home improvement partner since 2010. Located at Lati Bazar Zone-2, Gita Mandir Rd, we’ve dedicated over a decade to helping homeowners transform their spaces with expert style and reliable craftsmanship.
+          </p>
+          <p class="text-ink leading-relaxed">
+            We believe every home deserves a space that reflects your personality while adding real value. From kitchen remodels to bathroom renovations, our team combines local expertise with modern techniques to deliver results that last.
+          </p>
+          <div class="mt-8 pt-8 border-t border-slate-100">
+            <p class="font-medium text-ink">Our Mission</p>
+            <p class="mt-2 text-ink">
+              To transform homes with expert style, delivering exceptional quality and personalized service that exceeds expectations.
+            </p>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Story Image Placeholder -->
+          <div class="aspect-square rounded-2xl overflow-hidden bg-slate-200">
+            <div class="h-full w-full flex items-center justify-center text-slate-400">
+              <svg class="h-32 w-auto" viewBox="0 0 600 400" fill="none">
+                <rect width="600" height="400" rx="8" ry="8" fill="currentColor"/>
+                <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="48" fill="currentColor">
+                  Project Showcase
+                </text>
+              </svg>
+            </div>
+          </div>
+          <div class="absolute -inset-2 rounded-2xl opacity-5 bg-ac"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= STANDARDS GRID ========================= -->
+  <section class="py-24 bg-secondary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-heading font-semibold text-primary mb-4">Quality & Craftsmanship Standards</h2>
+        <p class="text-ink max-w-2xl mx-auto">
+          We maintain exacting standards across every project, from material selection to final finish.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Card 1 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow">
+          <div class="h-12 w-12 rounded-xl bg-ac flex items-center justify-center mb-4">
+            <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium text-primary mb-2">Quality Materials</h3>
+          <p class="text-slate-600 text-sm">We source only the finest materials from trusted suppliers to ensure durability and beauty in every project.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow">
+          <div class="h-12 w-12 rounded-xl bg-ac flex items-center justify-center mb-4">
+            <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium text-primary mb-2">Precision Craftsmanship</h3>
+          <p class="text-slate-600 text-sm">Our skilled specialists execute every detail with precision, from measurements to final installation.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow">
+          <div class="h-12 w-12 rounded-xl bg-ac flex items-center justify-center mb-4">
+            <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium text-primary mb-2">Customer First</h3>
+          <p class="text-slate-600 text-sm">Your vision guides every decision. We listen, advise, and deliver spaces that truly reflect your lifestyle.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow">
+          <div class="h-12 w-12 rounded-xl bg-ac flex items-center justify-center mb-4">
+            <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M8 14l2-2h4l2 2M8 10l2-2h4l2 2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium text-primary mb-2">Timely Delivery</h3>
+          <p class="text-slate-600 text-sm">We respect your time and commit to agreed-upon deadlines without compromising on quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TEAM & FACILITY ========================= -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+          <!-- Facility Image Placeholder -->
+          <div class="aspect-square rounded-2xl overflow-hidden bg-slate-200">
+            <div class="h-full w-full flex items-center justify-center text-slate-400">
+              <svg class="h-32 w-auto" viewBox="0 0 600 400" fill="none">
+                <rect width="600" height="400" rx="8" ry="8" fill="currentColor"/>
+                <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="48" fill="currentColor">
+                  Facility Overview
+                </text>
+              </svg>
+            </div>
+          </div>
+          <div class="absolute -inset-2 rounded-2xl opacity-5 bg-ac"></div>
+        </div>
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-heading font-semibold text-primary mb-6">Team & Facility</h2>
+          <p class="text-ink leading-relaxed mb-6">
+            Our team of home improvement specialists brings together years of collective experience in kitchen remodeling, bathroom renovation, flooring installation, paint consulting, and custom cabinetry.
+          </p>
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-secondary border border-slate-200">
+              <p class="font-medium text-primary">Lead Specialist</p>
+              <p class="mt-1 text-slate-500 text-sm">Overseeing project quality and client coordination from consultation to completion.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-secondary border border-slate-200">
+              <p class="font-medium text-primary">Client Care Team</p>
+              <p class="mt-1 text-slate-500 text-sm">Dedicated support for scheduling, updates, and ensuring your experience exceeds expectations.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-secondary border border-slate-200">
+              <p class="font-medium text-primary">Operations Manager</p>
+              <p class="mt-1 text-slate-500 text-sm">Coordinating timelines, resources, and delivering projects on schedule.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA SECTION ========================= -->
+  <section class="py-24 bg-primary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <p class="inline-block rounded-md bg-secondary px-4 py-2 text-sm font-medium text-primary mb-6">Ready to transform your home?</p>
+        <h2 class="text-4xl sm:text-5xl font-heading font-black text-white mb-4">Let's Build Something Amazing Together</h2>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="services.html" class="inline-flex items-center rounded-md bg-white px-6 py-3 text-base font-medium text-primary hover:bg-slate-100 transition-colors">
+            Explore Our Services
+            <svg class="ml-2 h-4 w-4" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="inline-flex items-center rounded-md bg-white px-6 py-3 text-base font-medium text-ink hover:bg-slate-100 transition-colors">
+            Book a Visit
+            <svg class="ml-2 h-4 w-4" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FLOATING WHATSAPP + FOOTER ========================= -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="https://wa.me/919979791000" class="rounded-full bg-ac p-3 hover:bg-orange-600 transition-colors shadow-lg shadow-slate-500/10" aria-label="WhatsApp us">
+      <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17 2H3c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h14c.9 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-5 13.64L9 15.05l1.47-1.47a6.04 6.04 0 0 1 4.25 1.18 6.04 6.04 0 0 1-1.18 4.25zM7 17v2h2v-2H7zm4-6v2h2v-2h-2zm4 6v2h2v-2h-2z"/>
+      </svg>
+    </a>
+  </div>
+
+  <footer class="bg-primary text-white py-20 border-t border-ac/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 mb-12">
+        <!-- Brand -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="h-6 w-6 text-ac" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="9" cy="9" r="3"/>
+              <circle cx="15" cy="15" r="3"/>
+            </svg>
+            <span class="text-lg font-heading font-semibold">Singhal Decor (Latibazar-2)</span>
+          </div>
+          <p class="text-slate-200 text-sm leading-relaxed">
+            Your trusted home improvement partner in Ahmedabad since 2010. Transforming houses into homes with expert style and reliable craftsmanship.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-heading text-sm mb-4">Quick Links</h3>
+          <nav class="space-y-2">
+            <a href="index.html" class="text-slate-300 hover:text-white transition-colors">Home</a>
+            <a href="about.html" class="text-slate-300 hover:text-white transition-colors">About</a>
+            <a href="services.html" class="text-slate-300 hover:text-white transition-colors">Services</a>
+            <a href="reviews.html" class="text-slate-300 hover:text-white transition-colors">Reviews</a>
+            <a href="contact.html" class="text-slate-300 hover:text-white transition-colors">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h3 class="font-heading text-sm mb-4">Contact</h3>
+          <nav class="space-y-3">
+            <p class="text-slate-300 text-sm">
+              Lati Bazar Zone-2, Gita Mandir Rd,<br>
+              Ahmedabad, Gujarat 380022
+            </p>
+            <p class="text-slate-300 text-sm">
+              <svg class="inline-block align-middle mr-2 h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9c-.25-.3-.46-.52-.68-.7a2 2 0 0 1-.2-.8 2 2 0 0 1 .5-2.1l1.18-1.18a13.31 13.31 0 0 0 1.66-1.85 13.31 13.31 0 0 0-1.85-1.66c-.3-.25-.52-.46-.7-.68a2 2 0 0 1-2.1-.2 2 2 0 0 1-.8-.45 2 2 0 0 1-2.11-.5L.66 6.09a2 2 0 0 1-.45-2.11 2 2 0 0 1 .5-2.1l1.18-1.18c.36-.3 1.09-.3 1.45 0a12.48 12.48 0 0 0 1.66 1.85 12.48 12.48 0 0 0 .7 2.81 2 2 0 0 1-.45 2.1l-1.18 1.18a2 2 0 0 1-.7.45 2 2 0 0 1-2.11.5 2 2 0 0 1-.8 1.96 2 2 0 0 1-.2 2.1z"/>
+              </path>
+              </svg>
+              099797 91000
+            </p>
+            <p class="text-slate-300 text-sm">
+              <svg class="inline-block align-middle mr-2 h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9c-.25-.3-.46-.52-.68-.7a2 2 0 0 1-.2-.8 2 2 0 0 1 .5-2.1l1.18-1.18a13.31 13.31 0 0 0 1.66-1.85 13.31 13.31 0 0 0-1.85-1.66c-.3-.25-.52-.46-.7-.68a2 2 0 0 1-2.1-.2 2 2 0 0 1-.8-.45 2 2 0 0 1-2.11-.5L.66 6.09a2 2 0 0 1-.45-2.11 2 2 0 0 1 .5-2.1l1.18-1.18c.36-.3 1.09-.3 1.45 0a12.48 12.48 0 0 0 1.66 1.85 12.48 12.48 0 0 0 .7 2.81 2 2 0 0 1-.45 2.1l-1.18 1.18a2 2 0 0 1-.7.45 2 2 0 0 1-2.11.5 2 2 0 0 1-.8 1.96 2 2 0 0 1-.2 2.1z"/>
+              </path>
+              </svg>
+              919979791000 (WhatsApp)
+            </p>
+            <p class="text-slate-300 text-sm">
+              Mon - Sat: By Appointment / Call for Hours
+            </p>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-900/10 text-center">
+        <p class="text-slate-400 text-sm">
+          &copy; 2024 Singhal Decor (Latibazar-2). All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= BOTTOM SCRIPTS ========================= -->
+  <script>
+    // Mobile hamburger toggle + slide-down drawer
+    const hamburger = document.querySelector('.mobile-menu-btn');
+    const drawer = document.getElementById('mobileDrawer');
+
+    if (hamburger && drawer) {
+      hamburger.addEventListener('click', () => {
+        drawer.classList.toggle('translate-x-full');
+      });
+    }
+  </script>
+
+  <script>
+    // IntersectionObserver scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+
+  <script>
+    // Floating WhatsApp button already in HTML above
+    // Ensure it's always visible and accessible
+    const waButton = document.querySelector('.fixed.bottom-6.right-6');
+    if (waButton) {
+      waButton.addEventListener('click', (e) => {
+        const waLink = waButton.querySelector('a');
+        if (waLink && waLink.href) {
+          window.open(waLink.href, '_blank');
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

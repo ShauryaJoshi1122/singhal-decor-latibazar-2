@@ -1,0 +1,43 @@
+{
+  "niche": "home improvement",
+  "tone": "trustworthy & inviting",
+  "tagline": "Transform your home with expert style",
+  "primary_hex": "#2D3748",
+  "secondary_hex": "#EDF2F7",
+  "accent_hex": "#FF6B35",
+  "surface_hex": "#FAFAFA",
+  "ink_hex": "#1A202C",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-500/10",
+  "brand_initials": "SD",
+  "services": [
+    {
+      "name": "Kitchen Remodeling",
+      "short": "Full kitchen renovation with modern layouts",
+      "benefit": "Increase home value and functionality"
+    },
+    {
+      "name": "Bathroom Renovation",
+      "short": "Spa-inspired bathroom makeovers",
+      "benefit": "Create a relaxing personal retreat"
+    },
+    {
+      "name": "Flooring Installation",
+      "short": "Expert installation of wood and tile",
+      "benefit": "Durable and beautiful floor surfaces"
+    },
+    {
+      "name": "Paint & Color Consulting",
+      "short": "Professional color selection and application",
+      "benefit": "Perfect ambiance for every room"
+    },
+    {
+      "name": "Custom Cabinetry",
+      "short": "Bespoke storage solutions crafted to fit",
+      "benefit": "Maximize space and organization"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
